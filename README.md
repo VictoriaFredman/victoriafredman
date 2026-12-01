@@ -1,6 +1,6 @@
 # ✨ Vitória Fredman
 
-🎨 UX/UI Designer en reconversion  
+🎨 Product Owner dans le spatial
 💻 Passionnée par la création d’interfaces et l’expérience utilisateur  
 📍 Basée en France  
 🚀 En constante évolution
